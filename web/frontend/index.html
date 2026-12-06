@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Freelance | Connect. Create. Innovate.</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="brand">
+            <div class="logo">AI</div>
+            <h2>AI<span>Freelance</span></h2>
+        </div>
+
+        <nav>
+            <button id="loginNav" onclick="showPage('loginPage')">
+                Sign In
+            </button>
+
+            <button id="registerNav" onclick="showPage('registerPage')">
+                Get Started
+            </button>
+
+            <button id="logoutNav" onclick="logout()" hidden>
+                Logout
+            </button>
+        </nav>
+    </header>
+
+    <main>
+
+        <div id="hero" class="hero">
+            <div class="eyebrow">✦ THE FUTURE OF AI WORK</div>
+
+            <h1>
+                Where AI talent
+                <span>meets opportunity.</span>
+            </h1>
+
+            <p>
+                Connect with skilled AI professionals.
+                Build smarter projects. Create the future.
+            </p>
+
+            <div class="features">
+                <div>✓ AI-powered services</div>
+                <div>✓ Expert freelancers</div>
+                <div>✓ Project collaboration</div>
+            </div>
+
+            <div class="tech-tags">
+                <span>Machine Learning</span>
+                <span>Generative AI</span>
+                <span>Data Science</span>
+                <span>Computer Vision</span>
+            </div>
+        </div>
+
+        <section id="loginPage" class="auth-card">
+            <div class="card-icon">↗</div>
+
+            <h1>Welcome back</h1>
+            <p>Sign in to your workspace.</p>
+
+            <form id="loginForm">
+                <label for="loginEmail">Email Address</label>
+
+                <input type="email" id="loginEmail"
+                    placeholder="you@example.com" required>
+
+                <label for="loginPassword">Password</label>
+
+                <input type="password" id="loginPassword"
+                    placeholder="Enter your password" required>
+
+                <button type="submit">Sign In →</button>
+            </form>
+
+            <p class="bottom-text">
+                New to AI Freelance?
+                <a href="#" onclick="showPage('registerPage'); return false;">
+                    Create an account
+                </a>
+            </p>
+        </section>
+
+        <section id="registerPage" class="auth-card" hidden>
+            <div class="card-icon">+</div>
+
+            <h1>Create Account</h1>
+            <p>Start your journey with AI Freelance.</p>
+
+            <form id="registerForm">
+                <label for="fullName">Full Name</label>
+                <input type="text" id="fullName"
+                    placeholder="Enter your full name"
+                    maxlength="100" required>
+
+                <label for="registerEmail">Email Address</label>
+                <input type="email" id="registerEmail"
+                    placeholder="you@example.com"
+                    maxlength="150" required>
+
+                <label for="registerPassword">Password</label>
+                <input type="password" id="registerPassword"
+                    placeholder="At least 8 characters"
+                    minlength="8" required>
+
+                <label for="userRole">Account Type</label>
+
+                <select id="userRole">
+                    <option value="Freelancer">Freelancer</option>
+                    <option value="Client">Client</option>
+                </select>
+
+                <button type="submit">Create Account →</button>
+            </form>
+
+            <p class="bottom-text">
+                Already have an account?
+                <a href="#" onclick="showPage('loginPage'); return false;">
+                    Sign In
+                </a>
+            </p>
+        </section>
+
+        <section id="dashboardPage" hidden>
+
+            <aside class="sidebar">
+                <div class="sidebar-title">WORKSPACE</div>
+                <div id="dashboardMenu" class="dashboard-menu"></div>
+            </aside>
+
+            <div class="workspace">
+
+                <div class="breadcrumb">Workspace / Dashboard</div>
+
+                <div class="welcome-banner">
+                    <span class="eyebrow">YOUR AI WORKSPACE</span>
+                    <h1 id="welcomeTitle"></h1>
+                    <p id="roleTitle"></p>
+                </div>
+
+                <div class="panel">
+                    <h2 id="contentTitle">Dashboard</h2>
+                    <div id="dashboardContent"></div>
+                </div>
+
+            </div>
+        </section>
+
+        <p id="message" role="status"></p>
+
+    </main>
+
+    <footer>
+        <span>AI Freelance Platform</span>
+        <span>Connect. Create. Innovate.</span>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
